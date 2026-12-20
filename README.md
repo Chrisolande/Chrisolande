@@ -69,7 +69,7 @@
 <p>End-to-end M5 forecasting system: Negative Binomial probabilistic head, GPU-accelerated sparse hierarchy aggregation (&lt;100ms across 42,840 nodes), Optuna HPO with W&amp;B tracking, and Dockerized FastAPI service with training-serving parity via artifact bundles. Achieves <strong>0.575 WRMSSE</strong> on M5 evaluation set with multi-window rolling-origin validation.</p>
 <img src="https://img.shields.io/badge/Status-Complete-00D4AA?style=flat-square" alt="Complete"/>
 <br/><br/>
-<a href="https://github.com/Chrisolande/TSMixer-Ext-HTS">
+<a href="https://github.com/Chrisolande/hierarchical-probabilistic-tsmixer">
 <img src="https://img.shields.io/badge/View%20Repo-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
 </a>
 <a href="https://wandb.ai/olandechris-/tsmixer-m5/reports/TSMixer-M5-Test-WRMSSE-Optimization-Report--VmlldzoxNzY5MzQ3NA?accessToken=n6bpmf6yiadweiscxlo7ggks6p47i209dp6l1h59bmqr2gqxl2qdxufj9arh4uhw">
@@ -90,7 +90,7 @@
 <p>Eliminates shortcut learning in financial fraud detection via counterfactual interventions on temporal graphs. Attention-based causal/environment partitioning + Beta-mixup backdoor adjustment enforce prediction invariance under distribution shift. <strong>0.709 ± 0.131 AUPRC</strong> on S-FFSD (5 seeds, chronological split).</p>
 <img src="https://img.shields.io/badge/Status-Complete-00D4AA?style=flat-square" alt="Complete"/>
 <br/><br/>
-<a href="https://github.com/Chrisolande/CounterFraud-GNN">
+<a href="https://github.com/Chrisolande/counterfactual-temporal-gnn-fraud">
 <img src="https://img.shields.io/badge/View%20Repo-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
 </a>
 </td>
@@ -106,7 +106,7 @@
 <p>Dual-loop sequential recommender with evidence-anchored correction gates and zero-cold-start SBERT embeddings. Fully automated W&amp;B Bayesian HPO pipeline (15-trial search → 5-seed confirmation → self-published report). Modular 10-module production package. <strong>0.586 ± 0.008 NDCG@10</strong> on Amazon Luxury Beauty with best-to-terminal drop of only 0.0019.</p>
 <img src="https://img.shields.io/badge/Status-Complete-00D4AA?style=flat-square" alt="Complete"/>
 <br/><br/>
-<a href="https://github.com/Chrisolande/latent-refinement-recsys">
+<a href="https://github.com/Chrisolande/recursive-latent-sequential-recsys">
 <img src="https://img.shields.io/badge/View%20Repo-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
 </a>
 <a href="https://wandb.ai/olandechris-/refinerec/reports/RefineRec-Bayesian-Optimization-and-Five-Seed-Validation--VmlldzoxNzc5NjQwNA?accessToken=egmmekquwgr4ygitbfcg578evciwogl5q9br61ooksbnaenypd4qznvduncqizzh">
