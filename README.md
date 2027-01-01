@@ -90,7 +90,7 @@
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
 </p>
-<p>Compact 12.03M-param <code>LynxSeg3D</code> models with GPU-resident feature-ring streaming inference for <strong>TotalSegmentator v3.0.0</strong> (46 structures across abdomen, thorax, and spine). Achieves <strong>0.8950 macro Dice</strong> (gated), <strong>−72% absent FPs</strong> (71→20), and <strong>~1.8 s/scan</strong> on T4 across 109 held-out test scans — pip-installable with no nnU-Net dependency.</p>
+<p>Compact 12.03M-param <code>LynxSeg3D</code> models with GPU-resident feature-ring streaming inference for <strong>TotalSegmentator v3.0.0</strong> (46 structures across abdomen, thorax, and spine). Achieves <strong>0.8950 macro Dice</strong> (gated), <strong>−72% absent FPs</strong> (71→20), and <strong>~1.8 s/scan</strong> on T4 across 109 held-out test scans; pip-installable with no nnU-Net dependency.</p>
 <img src="https://img.shields.io/badge/Status-Complete-00D4AA?style=flat-square" alt="Complete"/>
 <br/><br/>
 <a href="https://github.com/Chrisolande/LynxSeg">
