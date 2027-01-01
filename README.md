@@ -42,75 +42,81 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<h3>⛈️ Australian Rainfall Dynamics</h3>
+<h3>🌧️ Semicontinuous Precipitation GLMM</h3>
 <p><em>Hierarchical Zero-Inflated Gamma Modeling</em></p>
 <p>
 <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
 <img src="https://img.shields.io/badge/glmmTMB-orange?style=flat-square" alt="glmmTMB"/>
 <img src="https://img.shields.io/badge/Quarto-4B9FD5?style=flat-square&logo=quarto&logoColor=white" alt="Quarto"/>
 </p>
-<p>Models 142k+ daily rainfall observations across 49 stations using a Mixed-Effects ZIG framework that separates occurrence (logistic hurdle) from intensity (Gamma GLMM). Includes circular wind decomposition, ghost-sensor provenance tracking, DHARMa residual diagnostics (dispersion p=0.152, ZI ratio=1.00), and cumulative model selection (ΔAIC=−61,518 from null). Future work: EVT tail augmentation + INLA.</p>
+<p>Models 142k+ daily rainfall observations across 49 Australian stations using a Mixed-Effects ZIG framework separating occurrence (logistic hurdle) from intensity (Gamma GLMM). Includes circular wind decomposition, ghost-sensor provenance tracking, DHARMa diagnostics (dispersion p=0.152, ZI ratio=1.00), and cumulative model selection (ΔAIC=−61,518 from null).</p>
 <img src="https://img.shields.io/badge/Status-Complete-00D4AA?style=flat-square" alt="Complete"/>
 <br/><br/>
-<a href="https://chrisolande.github.io/australian-rainfall-dynamics/">
-<img src="https://img.shields.io/badge/View%20Full%20Report-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View Report"/>
+<a href="https://github.com/Chrisolande/semicontinuous-precipitation-glmm">
+<img src="https://img.shields.io/badge/View%20Repo-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
+</a>
+<a href="https://olande.tech/semicontinuous-precipitation-glmm/">
+<img src="https://img.shields.io/badge/View%20Report-00D4AA?style=for-the-badge&logo=quarto&logoColor=white" alt="View Report"/>
 </a>
 </td>
 
 <td align="center" width="50%">
-<h3>⚡ TSMixer-Ext-HTS: Probabilistic Retail Forecasting</h3>
-<p><em>Production Hierarchical Forecasting Service</em></p>
+<h3>🗺️ Small-Area Disease Risk Dynamics</h3>
+<p><em>Spatial Epidemiology &amp; Multi-Family Benchmark</em></p>
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
+<img src="https://img.shields.io/badge/R--INLA-0D9488?style=flat-square" alt="R-INLA"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Quarto-4B9FD5?style=flat-square&logo=quarto&logoColor=white" alt="Quarto"/>
 </p>
-<p>End-to-end M5 forecasting system: Negative Binomial probabilistic head, GPU-accelerated sparse hierarchy aggregation (&lt;100ms across 42,840 nodes), Optuna HPO with W&amp;B tracking, and Dockerized FastAPI service with training-serving parity via artifact bundles. Achieves <strong>0.575 WRMSSE</strong> on M5 evaluation set with multi-window rolling-origin validation.</p>
+<p>Compares 5 modeling families (Classical, BYM2 <code>R-INLA</code>, <code>XGB-BYM2</code>/<code>SPAR-Forest</code>, PyTorch <code>NB-GATv2</code>, pre-spec pooling) across Greater Glasgow (N=271) and England MSOAs (N=6,791) on locked Leave-Region-Out CV. Pre-spec family pool leads every metric (<strong>2.91 deviance, 0.780 exceedance AUC</strong>); quantifies <strong>+0.488</strong> random-vs-spatial CV optimism bias, Spatial+ confounding, and AOA limits.</p>
 <img src="https://img.shields.io/badge/Status-Complete-00D4AA?style=flat-square" alt="Complete"/>
 <br/><br/>
-<a href="https://github.com/Chrisolande/hierarchical-probabilistic-tsmixer">
+<a href="https://github.com/Chrisolande/small-area-disease-risk-dynamics">
 <img src="https://img.shields.io/badge/View%20Repo-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
 </a>
-<a href="https://wandb.ai/olandechris-/tsmixer-m5/reports/TSMixer-M5-Test-WRMSSE-Optimization-Report--VmlldzoxNzY5MzQ3NA?accessToken=n6bpmf6yiadweiscxlo7ggks6p47i209dp6l1h59bmqr2gqxl2qdxufj9arh4uhw">
-<img src="https://img.shields.io/badge/W%26B%20Report-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" alt="W&amp;B Report"/>
+<a href="https://olande.tech/small-area-disease-risk-dynamics/">
+<img src="https://img.shields.io/badge/View%20Report-00D4AA?style=for-the-badge&logo=quarto&logoColor=white" alt="View Report"/>
 </a>
 </td>
 </tr>
 
 <tr>
 <td align="center" width="50%">
-<h3>🕸️ CounterFraud-GNN: Invariant Fraud Detection</h3>
-<p><em>Causal Temporal Graph Learning</em></p>
+<h3>🩻 LynxSeg: 3D CT Segmentation</h3>
+<p><em>T4-Tensor-Core-Native Streaming Inference</em></p>
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/Lightning-792EE5?style=flat-square&logo=pytorchlightning&logoColor=white" alt="Lightning"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
 </p>
-<p>Eliminates shortcut learning in financial fraud detection via counterfactual interventions on temporal graphs. Attention-based causal/environment partitioning + Beta-mixup backdoor adjustment enforce prediction invariance under distribution shift. <strong>0.709 ± 0.131 AUPRC</strong> on S-FFSD (5 seeds, chronological split).</p>
+<p>Compact 12.03M-param <code>LynxSeg3D</code> models with GPU-resident feature-ring streaming inference for <strong>TotalSegmentator v3.0.0</strong> (46 structures across abdomen, thorax, and spine). Achieves <strong>0.8950 macro Dice</strong> (gated), <strong>−72% absent FPs</strong> (71→20), and <strong>~1.8 s/scan</strong> on T4 across 109 held-out test scans — pip-installable with no nnU-Net dependency.</p>
 <img src="https://img.shields.io/badge/Status-Complete-00D4AA?style=flat-square" alt="Complete"/>
 <br/><br/>
-<a href="https://github.com/Chrisolande/counterfactual-temporal-gnn-fraud">
+<a href="https://github.com/Chrisolande/LynxSeg">
 <img src="https://img.shields.io/badge/View%20Repo-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
+</a>
+<a href="https://huggingface.co/ChrisOlande/lynxseg-ckpts">
+<img src="https://img.shields.io/badge/HF%20Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HF Models"/>
+</a>
+<a href="https://forge.coreweave.com/wandb/olandechris-/lynxseg/reports/LynxSeg-Multi-anatomy-Segmentation-Study--VmlldzoxODQ4OTU4MQ?accessToken=n4s45g8y0ci26osiwqo8omg5mwhpfkf8p2en2gyylszyi36b998mqti38cu25csg">
+<img src="https://img.shields.io/badge/W%26B%20Report-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" alt="W&amp;B Report"/>
 </a>
 </td>
 
 <td align="center" width="50%">
-<h3>🔁 RefineRec: Iterative Latent Refinement</h3>
-<p><em>Automated Sequential Recommendation</em></p>
+<h3>🕸️ CounterFraud-GNN: Invariant Fraud Detection</h3>
+<p><em>Causal Temporal Graph Learning &amp; Conformal Triage</em></p>
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
 <img src="https://img.shields.io/badge/Lightning-792EE5?style=flat-square&logo=pytorchlightning&logoColor=white" alt="Lightning"/>
 </p>
-<p>Dual-loop sequential recommender with evidence-anchored correction gates and zero-cold-start SBERT embeddings. Fully automated W&amp;B Bayesian HPO pipeline (15-trial search → 5-seed confirmation → self-published report). Modular 10-module production package. <strong>0.586 ± 0.008 NDCG@10</strong> on Amazon Luxury Beauty with best-to-terminal drop of only 0.0019.</p>
+<p>Causal temporal GNN fraud scorer with counterfactual interventions, conformal triage (<code>ALLOW</code>/<code>REVIEW</code>/<code>BLOCK</code>), and streaming alert explanations on S-FFSD. Achieves <strong>0.7750 ± 0.1148 AUPRC</strong> mean (<strong>0.7856</strong> 5-seed ensemble) in a <strong>252 KB bundle</strong> at <strong>8.95 ms/tx</strong> on CPU.</p>
 <img src="https://img.shields.io/badge/Status-Complete-00D4AA?style=flat-square" alt="Complete"/>
 <br/><br/>
-<a href="https://github.com/Chrisolande/recursive-latent-sequential-recsys">
+<a href="https://github.com/Chrisolande/counterfactual-temporal-gnn-fraud">
 <img src="https://img.shields.io/badge/View%20Repo-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="View Repo"/>
-</a>
-<a href="https://wandb.ai/olandechris-/refinerec/reports/RefineRec-Bayesian-Optimization-and-Five-Seed-Validation--VmlldzoxNzc5NjQwNA?accessToken=egmmekquwgr4ygitbfcg578evciwogl5q9br61ooksbnaenypd4qznvduncqizzh">
-<img src="https://img.shields.io/badge/W%26B%20Report-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" alt="W&amp;B Report"/>
 </a>
 </td>
 </tr>
